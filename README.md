@@ -28,13 +28,13 @@
 - nb rebonds
 - nb contres
 - nb interceptions
-- nb fautes provoquées
+- nb fautes
 - BPM défensif
 
 ## Création 
 - nb assists
 - nb turnover
-- nb fautes
+- nb fautes provoquées
 
 # Critères pour la détection de profil d'équipe : 
 ## Rythme et transition
