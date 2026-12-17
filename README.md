@@ -6,7 +6,7 @@
 - essayer de voir si un joueur/équipe a fait les playoffs
 - prédiction de victoire 
 
-Critères pour la détection de joueurs : 
+# Critères pour la détection de joueurs : 
 ## Attaque
 - pts/100 possessions
 - nb de tirs
@@ -36,7 +36,7 @@ Critères pour la détection de joueurs :
 - nb turnover
 - nb fautes
 
-Critères pour la détection de profil d'équipe : 
+# Critères pour la détection de profil d'équipe : 
 ## Rythme et transition
 - pace
 - durée moyenne possession
@@ -81,7 +81,7 @@ Critères pour la détection de profil d'équipe :
 - nb de reprises du score
 
 
-2e approche (4 facteurs de Dean Oliver) :
+# 2e approche (4 facteurs de Dean Oliver) :
 - effective Field Goal %
 - turnover/possessions
 - rebonds offensifs
